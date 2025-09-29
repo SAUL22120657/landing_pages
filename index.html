@@ -1,1 +1,150 @@
-"<!DOCTYPE html><html><head><title>Inicio</title></head><body><h1>Hola Mundo</h1></body></html>" 
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hot Wheels - Landing Page</title>
+  <!-- Materialize CSS -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Roboto', sans-serif; }
+    .hero {
+      background: url('https://cdn.pixabay.com/photo/2016/03/27/22/22/car-1284611_1280.jpg') no-repeat center center;
+      background-size: cover;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 2px 2px 5px #000;
+    }
+    .hero h1 { font-size: 4rem; }
+    .section-title { margin-bottom: 2rem; }
+    .card-image img { height: 200px; object-fit: cover; }
+    footer { padding: 2rem 0; }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="red darken-3">
+    <div class="nav-wrapper container">
+      <a href="#" class="brand-logo">Hot Wheels</a>
+      <a href="#" data-target="mobile-demo" class="sidenav-trigger"><i class="material-icons">menu</i></a>
+      <ul class="right hide-on-med-and-down">
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Sidenav Mobile -->
+  <ul class="sidenav" id="mobile-demo">
+    <li><a href="#productos">Productos</a></li>
+    <li><a href="#nosotros">Nosotros</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+  </ul>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="center-align">
+      <h1>¡Bienvenido al mundo Hot Wheels!</h1>
+      <a class="btn-large red darken-3" href="#productos">Explora los modelos</a>
+    </div>
+  </section>
+
+  <!-- Productos Section -->
+  <section id="productos" class="section container">
+    <h2 class="section-title center-align">Nuestros Modelos</h2>
+    <div class="row">
+      <div class="col s12 m6 l4">
+        <div class="card">
+          <div class="card-image">
+            <img src="https://cdn.pixabay.com/photo/2016/03/27/22/22/car-1284611_1280.jpg" alt="Hot Wheels Carro 1">
+          </div>
+          <div class="card-content">
+            <span class="card-title">Speedster</span>
+            <p>Modelo clásico de Hot Wheels con diseño aerodinámico.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col s12 m6 l4">
+        <div class="card">
+          <div class="card-image">
+            <img src="https://cdn.pixabay.com/photo/2016/03/27/22/23/car-1284612_1280.jpg" alt="Hot Wheels Carro 2">
+          </div>
+          <div class="card-content">
+            <span class="card-title">Flame Racer</span>
+            <p>Vehículo con llamas decorativas, velocidad garantizada.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col s12 m6 l4">
+        <div class="card">
+          <div class="card-image">
+            <img src="https://share.google/images/Kxktwc3H0k3WBbgU3" alt="Hot Wheels Carro 3">
+          </div>
+          <div class="card-content">
+            <span class="card-title">Turbo Monster</span>
+            <p>Modelo robusto para aventuras extremas y carreras.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Nosotros Section -->
+  <section id="nosotros" class="section grey lighten-4">
+    <div class="container">
+      <h2 class="section-title center-align">Sobre Hot Wheels</h2>
+      <p>Hot Wheels es la marca líder de autos en miniatura que ha inspirado generaciones de niños y coleccionistas. Desde 1968, nos enfocamos en ofrecer modelos detallados, innovadores y con gran desempeño en pistas y colecciones.</p>
+    </div>
+  </section>
+
+  <!-- Contacto Section -->
+  <section id="contacto" class="section container">
+    <h2 class="section-title center-align">Contacto</h2>
+    <div class="row">
+      <form class="col s12">
+        <div class="row">
+          <div class="input-field col s12 m6">
+            <input id="nombre" type="text" class="validate">
+            <label for="nombre">Nombre</label>
+          </div>
+          <div class="input-field col s12 m6">
+            <input id="email" type="email" class="validate">
+            <label for="email">Email</label>
+          </div>
+        </div>
+        <div class="row">
+          <div class="input-field col s12">
+            <textarea id="mensaje" class="materialize-textarea"></textarea>
+            <label for="mensaje">Mensaje</label>
+          </div>
+        </div>
+        <div class="row center-align">
+          <button class="btn red darken-3" type="submit">Enviar</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="red darken-3 white-text center-align">
+    <div class="container">
+      <p>&copy; 2025 Hot Wheels. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      var elems = document.querySelectorAll('.sidenav');
+      M.Sidenav.init(elems);
+    });
+  </script>
+</body>
+</html>
