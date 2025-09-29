@@ -1,1 +1,127 @@
-"<!DOCTYPE html><html><head><title>Inicio</title></head><body><h1>Hola Mundo</h1></body></html>" 
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Champions League - Landing Page</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Para sombra de texto en hero */
+    .text-shadow {
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+    }
+  </style>
+</head>
+<body class="bg-gray-900 text-white">
+
+  <!-- Navbar -->
+  <nav class="bg-blue-900 p-4">
+    <div class="container mx-auto flex justify-between items-center">
+      <a href="#" class="text-2xl font-bold">Champions League</a>
+      <ul class="hidden md:flex space-x-6">
+        <li><a href="#equipos" class="hover:text-yellow-400">Equipos</a></li>
+        <li><a href="#partidos" class="hover:text-yellow-400">Próximos Partidos</a></li>
+        <li><a href="#contacto" class="hover:text-yellow-400">Contacto</a></li>
+      </ul>
+      <button class="md:hidden text-white" id="menu-btn">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+    <!-- Mobile menu -->
+    <ul class="md:hidden hidden flex-col bg-blue-800 mt-2 p-2" id="mobile-menu">
+      <li><a href="#equipos" class="block py-1">Equipos</a></li>
+      <li><a href="#partidos" class="block py-1">Próximos Partidos</a></li>
+      <li><a href="#contacto" class="block py-1">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="relative h-screen bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1521412644187-c49fa049e84d?auto=format&fit=crop&w=1950&q=80');">
+    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center">
+      <div class="text-center px-4">
+        <h1 class="text-5xl md:text-6xl font-bold text-shadow">Champions League</h1>
+        <p class="mt-4 text-xl md:text-2xl text-shadow">El torneo más emocionante de Europa</p>
+        <a href="#equipos" class="mt-6 inline-block bg-yellow-500 text-black font-bold px-6 py-3 rounded hover:bg-yellow-400 transition">Ver Equipos</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Equipos Section -->
+  <section id="equipos" class="py-20 bg-gray-800">
+    <div class="container mx-auto text-center">
+      <h2 class="text-4xl font-bold mb-12">Equipos Participantes</h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+        <div class="bg-gray-700 rounded-lg p-4 hover:scale-105 transform transition">
+          <img src="https://upload.wikimedia.org/wikipedia/en/5/53/Real_Madrid_CF.svg" alt="Real Madrid" class="mx-auto h-24">
+          <h3 class="mt-4 text-xl font-semibold">Real Madrid</h3>
+        </div>
+        <div class="bg-gray-700 rounded-lg p-4 hover:scale-105 transform transition">
+          <img src="https://upload.wikimedia.org/wikipedia/en/c/cc/FC_Barcelona_logo.svg" alt="Barcelona" class="mx-auto h-24">
+          <h3 class="mt-4 text-xl font-semibold">Barcelona</h3>
+        </div>
+        <div class="bg-gray-700 rounded-lg p-4 hover:scale-105 transform transition">
+          <img src="https://upload.wikimedia.org/wikipedia/en/0/0c/Bayern_Munich_logo.svg" alt="Bayern Munich" class="mx-auto h-24">
+          <h3 class="mt-4 text-xl font-semibold">Bayern Munich</h3>
+        </div>
+        <div class="bg-gray-700 rounded-lg p-4 hover:scale-105 transform transition">
+          <img src="https://upload.wikimedia.org/wikipedia/en/e/eb/Manchester_United_FC_crest.svg" alt="Manchester United" class="mx-auto h-24">
+          <h3 class="mt-4 text-xl font-semibold">Manchester United</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Próximos Partidos Section -->
+  <section id="partidos" class="py-20 bg-gray-900">
+    <div class="container mx-auto text-center">
+      <h2 class="text-4xl font-bold mb-12">Próximos Partidos</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-gray-800 p-6 rounded-lg hover:bg-gray-700 transition">
+          <h3 class="text-2xl font-semibold mb-2">Real Madrid vs PSG</h3>
+          <p>Fecha: 05/10/2025</p>
+          <p>Hora: 20:00 CET</p>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg hover:bg-gray-700 transition">
+          <h3 class="text-2xl font-semibold mb-2">Barcelona vs Bayern</h3>
+          <p>Fecha: 06/10/2025</p>
+          <p>Hora: 21:00 CET</p>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg hover:bg-gray-700 transition">
+          <h3 class="text-2xl font-semibold mb-2">Manchester United vs Juventus</h3>
+          <p>Fecha: 07/10/2025</p>
+          <p>Hora: 20:45 CET</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto Section -->
+  <section id="contacto" class="py-20 bg-gray-800">
+    <div class="container mx-auto text-center">
+      <h2 class="text-4xl font-bold mb-12">Contacto</h2>
+      <form class="max-w-xl mx-auto space-y-6">
+        <input type="text" placeholder="Nombre" class="w-full p-3 rounded text-black">
+        <input type="email" placeholder="Email" class="w-full p-3 rounded text-black">
+        <textarea placeholder="Mensaje" class="w-full p-3 rounded text-black"></textarea>
+        <button class="bg-yellow-500 text-black px-6 py-3 rounded font-bold hover:bg-yellow-400 transition">Enviar</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-blue-900 py-8 text-center">
+    <p>&copy; 2025 Champions League. Todos los derechos reservados.</p>
+  </footer>
+
+  <script>
+    const btn = document.getElementById('menu-btn');
+    const menu = document.getElementById('mobile-menu');
+    btn.addEventListener('click', () => {
+      menu.classList.toggle('hidden');
+    });
+  </script>
+
+</body>
+</html>
